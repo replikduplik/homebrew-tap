@@ -24,6 +24,7 @@ cask "tokenglass" do
     "~/Library/Application Support/Tokenglass",
     "~/Library/Caches/com.cagdassahin.Tokenglass",
     "~/Library/HTTPStorages/com.cagdassahin.Tokenglass",
+    "~/Library/HTTPStorages/com.cagdassahin.Tokenglass.binarycookies",
     "~/Library/Preferences/com.cagdassahin.Tokenglass.plist",
   ]
 end
