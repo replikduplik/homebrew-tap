@@ -1,6 +1,6 @@
 cask "tokenglass" do
-  version "0.9.1"
-  sha256 "fcc4945b62cfd0d7e46812bf39495aaff5331dbaaf3ce2cd44b79b59f6b1d9f8"
+  version "1.0"
+  sha256 "05c1dfbe32c5f9af09e6656348f763430d80d86e295c5fb79800ae116220ddd5"
 
   url "https://github.com/replikduplik/tokenglass/releases/download/v#{version}/Tokenglass-#{version}.dmg"
   name "Tokenglass"
